@@ -2,13 +2,13 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Jude Mwenda # the website title (if blank, full name will be used instead)
+title: blank # the website title (if blank, full name will be used instead)
 first_name: Jude
 #middle_name: R.
 last_name: Mwenda
 email: mwenda@gatech.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Student, Researcher.
+  Researcher, Scholar, Social Scientist.
 footer_text: >
 
 
@@ -62,7 +62,7 @@ wikidata_id: # your wikidata id
 dblp_url: # your DBLP profile url
 stackoverflow_id: #your stackoverflow id
 
-rss_icon: true
+rss_icon: false
 
 contact_note: >
   Please email me to get in touch.
